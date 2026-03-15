@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* YouthLink Africa — Warm Amber + Forest Green palette */
+    --background: 0.97 0.01 85;
+    --foreground: 0.22 0.04 55;
+
+    --card: 1 0 0;
+    --card-foreground: 0.22 0.04 55;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.22 0.04 55;
+
+    /* Primary: rich amber/gold */
+    --primary: 0.72 0.18 68;
+    --primary-foreground: 0.15 0.03 50;
+
+    /* Secondary: forest green */
+    --secondary: 0.42 0.13 155;
+    --secondary-foreground: 0.97 0.01 85;
+
+    /* Muted: warm sand */
+    --muted: 0.93 0.03 80;
+    --muted-foreground: 0.52 0.04 65;
+
+    /* Accent: terracotta */
+    --accent: 0.62 0.15 38;
+    --accent-foreground: 0.97 0.01 85;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.97 0.01 85;
+
+    --border: 0.88 0.03 75;
+    --input: 0.88 0.03 75;
+    --ring: 0.72 0.18 68;
+
+    --radius: 0.75rem;
+
+    /* Charts */
+    --chart-1: 0.72 0.18 68;
+    --chart-2: 0.42 0.13 155;
+    --chart-3: 0.62 0.15 38;
+    --chart-4: 0.65 0.14 200;
+    --chart-5: 0.58 0.18 290;
+
+    /* Sidebar */
+    --sidebar: 0.22 0.04 55;
+    --sidebar-foreground: 0.97 0.01 85;
+    --sidebar-primary: 0.72 0.18 68;
+    --sidebar-primary-foreground: 0.15 0.03 50;
+    --sidebar-accent: 0.3 0.05 55;
+    --sidebar-accent-foreground: 0.97 0.01 85;
+    --sidebar-border: 0.3 0.05 55;
+    --sidebar-ring: 0.72 0.18 68;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    font-family: "Bricolage Grotesque", sans-serif;
+  }
+}
+
+/* Safe area support */
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+/* Mobile scrolling */
+.scroll-smooth-mobile {
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+}
